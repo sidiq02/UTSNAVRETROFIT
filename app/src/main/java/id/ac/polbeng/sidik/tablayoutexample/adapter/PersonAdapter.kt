@@ -38,9 +38,9 @@ class PersonAdapter(
 
         holder.binding.tvGender.text = person.gender
         Glide.with(holder.itemView.context)
-            .load(person.image)
+            .load("https://api.dicebear.com/7.x/adventurer/png?seed=${person.firstname}")
             .placeholder(android.R.drawable.ic_menu_gallery)
-            .error(android.R.drawable.ic_menu_gallery)
+            .error(android.R.drawable.ic_delete)
             .into(holder.binding.imgPhoto)
 
         // Klik item tampil detail address

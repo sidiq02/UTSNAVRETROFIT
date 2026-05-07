@@ -15,36 +15,36 @@
         android:scaleType="centerCrop"/>
 
     <TextView
-        android:id="@+id/tvNama"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Sidik"
-        android:textSize="24sp"
+        android:text="Nama : Sidik"
+        android:textSize="20sp"
         android:textStyle="bold"
         android:layout_marginTop="16dp"/>
 
     <TextView
-        android:id="@+id/tvNim"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="NIM : 6304250086"
-        android:textSize="18sp"
-        android:layout_marginTop="8dp"/>
+        android:text="Email : sidik@polbeng.ac.id"/>
 
     <TextView
-        android:id="@+id/tvKelas"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Kelas : RPL 2D"
-        android:textSize="18sp"
-        android:layout_marginTop="8dp"/>
+        android:text="No HP : 081226499000"/>
 
     <TextView
-        android:id="@+id/tvProdi"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Teknik Informatika"
-        android:textSize="18sp"
-        android:layout_marginTop="8dp"/>
+        android:text="Prodi : Rekayasa Perangkat Lunak"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Jurusan : Teknologi Informasi"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Perguruan Tinggi : Politeknik Negeri Bengkalis"/>
 
 </LinearLayout>
